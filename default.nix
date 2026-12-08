@@ -246,7 +246,6 @@ let
             pipeTo = pipef: mergeAttrs { inherit pipef; };
             leaves = mergeAttrs { pipef = i: i; };
             leafs =
-              builtins.warn "import-tree.leafs has been deprecated. Use import-tree.leaves instead."
                 (mergeAttrs {
                   pipef = i: i;
                 });
